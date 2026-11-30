@@ -53,6 +53,12 @@ export default function RootLayout({ children }) {
           data-cfasync="false"
         />
         <Script
+          id="adsterra-ad-unit-3"
+          src="https://bauval.org/14/b8ee7c53e9f1c74586308ffaf8bbca4c"
+          strategy="afterInteractive"
+          data-cfasync="false"
+        />
+        <Script
           id="adsterra-ad-unit"
           src="https://bauval.org/21/99c54f17dcd2cdf1c16fc29e9b32eabe"
           strategy="afterInteractive"
