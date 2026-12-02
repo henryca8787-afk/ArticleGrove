@@ -54,6 +54,27 @@ export default function RootLayout({ children }) {
           async
           data-cfasync="false"
         />
+        <Script
+          id="monetag-zone-318855"
+          src="https://quge5.com/88/tag.min.js"
+          strategy="afterInteractive"
+          data-zone="318855"
+          async
+          data-cfasync="false"
+        />
+
+        <Script id="nap5k-zone-12258346" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='12258346',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
+        <Script id="nap5k-zone-12258345" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='12258345',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
+        <Script id="nap5k-zone-12258344" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='12258344',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
+        <Script id="nap5k-zone-12258341" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='12258341',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
 
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
