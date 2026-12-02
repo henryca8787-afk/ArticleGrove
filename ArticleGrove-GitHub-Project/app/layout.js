@@ -2,6 +2,7 @@ import "./globals.css";
 import Script from "next/script";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import AdsterraBanner from "@/components/AdsterraBanner";
 import { siteConfig } from "@/lib/site";
 
 const GA_MEASUREMENT_ID = "G-JF0P1WN4C4";
@@ -85,6 +86,7 @@ export default function RootLayout({ children }) {
         <SiteHeader />
         <main>{children}</main>
         <div id="container-99c54f17dcd2cdf1c16fc29e9b32eabe" />
+        <AdsterraBanner />
         <SiteFooter />
       </body>
     </html>
