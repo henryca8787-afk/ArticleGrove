@@ -2,7 +2,6 @@ import "./globals.css";
 import Script from "next/script";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
-import AdsterraBanner from "@/components/AdsterraBanner";
 import { siteConfig } from "@/lib/site";
 
 const GA_MEASUREMENT_ID = "G-JF0P1WN4C4";
@@ -55,26 +54,6 @@ export default function RootLayout({ children }) {
           async
           data-cfasync="false"
         />
-        <Script
-          id="adsterra-advertising"
-          src="https://abscloud.org/1/a2a723489a84ce358008c64f724992e4"
-          strategy="afterInteractive"
-          data-cfasync="false"
-        />
-        <Script
-          id="adsterra-ad-unit-3"
-          src="https://bauval.org/14/b8ee7c53e9f1c74586308ffaf8bbca4c"
-          strategy="afterInteractive"
-          data-cfasync="false"
-        />
-        <Script
-          id="adsterra-ad-unit"
-          src="https://bauval.org/21/99c54f17dcd2cdf1c16fc29e9b32eabe"
-          strategy="afterInteractive"
-          async
-          fetchPriority="high"
-          data-cfasync="false"
-        />
 
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
@@ -93,8 +72,6 @@ export default function RootLayout({ children }) {
 
         <SiteHeader />
         <main>{children}</main>
-        <div id="container-99c54f17dcd2cdf1c16fc29e9b32eabe" />
-        <AdsterraBanner />
         <SiteFooter />
       </body>
     </html>
