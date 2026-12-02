@@ -48,6 +48,14 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <Script
+          id="monetag-zone-318854"
+          src="https://quge5.com/88/tag.min.js"
+          strategy="afterInteractive"
+          data-zone="318854"
+          async
+          data-cfasync="false"
+        />
+        <Script
           id="adsterra-advertising"
           src="https://abscloud.org/1/a2a723489a84ce358008c64f724992e4"
           strategy="afterInteractive"
