@@ -47,6 +47,26 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <Script
+          id="adsterra-advertising"
+          src="https://abscloud.org/1/a2a723489a84ce358008c64f724992e4"
+          strategy="afterInteractive"
+          data-cfasync="false"
+        />
+        <Script
+          id="adsterra-ad-unit"
+          src="https://bauval.org/21/99c54f17dcd2cdf1c16fc29e9b32eabe"
+          strategy="afterInteractive"
+          async
+          fetchPriority="high"
+          data-cfasync="false"
+        />
+        <Script
+          id="adsterra-ad-unit-3"
+          src="https://bauval.org/14/b8ee7c53e9f1c74586308ffaf8bbca4c"
+          strategy="afterInteractive"
+          data-cfasync="false"
+        />
+        <Script
           id="monetag-zone-318854"
           src="https://quge5.com/88/tag.min.js"
           strategy="afterInteractive"
@@ -93,6 +113,7 @@ export default function RootLayout({ children }) {
 
         <SiteHeader />
         <main>{children}</main>
+        <div id="container-99c54f17dcd2cdf1c16fc29e9b32eabe" />
         <SiteFooter />
       </body>
     </html>
